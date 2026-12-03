@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://djroyerydavid.github.io/djroyery-website/sitemap.xml

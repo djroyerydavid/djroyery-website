@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://djroyerydavid.github.io/djroyery-website/</loc>
-  </url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/animal-coloring-book.html</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/14-places-that-dont-look-real.html</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/the-wonders-of-the-world.html</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/the-cozy-cat-bakery.html</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/building-wealth-made-simple.html</loc></url>
+  <url><loc>https://djroyerydavid.github.io/djroyery-website/books/the-millionaires-promise.html</loc></url>
 </urlset>
