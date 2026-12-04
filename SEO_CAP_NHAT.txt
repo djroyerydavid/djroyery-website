@@ -1,0 +1,8 @@
+DJROYERY DAVID — SEO CONTENT UPDATE
+
+1. Upload index.html, sitemap.xml, robots.txt and the books folder to the ROOT of the GitHub repository.
+2. KEEP the existing assets folder; it contains all book covers and the author avatar.
+3. Do not upload the outer ZIP folder itself; preserve books/*.html paths.
+4. Google Search Console: existing indexing requests do not need repeating. Check sitemap status later.
+5. Updates: added distinct topical copy, internal links between books, US-English Open Graph locale, and linked book titles.
+6. SEO does not guarantee search traffic or rankings.
